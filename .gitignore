@@ -1,0 +1,13 @@
+test/
+.vscode/
+
+hw1/
+
+hw2/codes/report.ipynb
+hw2/codes/dataset/
+hw2/codes/figs/
+hw2/codes/best_model/
+
+__pycache__/
+
+*.pickle
