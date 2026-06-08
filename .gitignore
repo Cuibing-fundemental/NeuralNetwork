@@ -11,3 +11,10 @@ hw2/codes/best_model/
 __pycache__/
 
 *.pickle
+
+wandb/
+models/
+data/
+pic/
+tools/
+log/

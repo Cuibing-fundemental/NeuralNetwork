@@ -1,0 +1,28 @@
+program: train.py
+
+method: bayes
+
+metric:
+  name: val/acc
+  goal: maximize
+
+parameters:
+  epochs:
+    value: 20
+
+  seed:
+    value: 42
+
+  optimizer:
+    values: ["adamw", "sgd"]
+
+  lr:
+    distribution: log_uniform_values
+    min: 0.0001
+    max: 0.01
+
+  weight_decay:
+    values: [0.0, 0.0001, 0.0005, 0.001, 0.005]
+
+  momentum:
+    values: [0.9]
